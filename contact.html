@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Mr Handyman & Appliance Installer LLC for free estimates on handyman repairs, plumbing, electrical, gas work, and appliance installation across Northern Virginia.">
+  <meta name="robots" content="noindex">
+  <title>Contact Us - Mr Handyman & Appliance Installer LLC</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Mr Handyman & Appliance Installer LLC - Home">
+        <img src="images/logo-mascot.png" alt="Mr Handyman mascot" class="logo-mark" width="48" height="48">
+        <span class="logo-copy">
+          <span class="logo-text">Mr Handyman & Appliance Installer LLC</span>
+          <span class="logo-tagline">Northern VA Handyman</span>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#our-work">Our Work</a></li>
+          <li><a href="index.html#areas">Service Areas</a></li>
+          <li><a href="contact.html" class="cta-nav active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact page-contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="contact-title" class="fade-in">Get in Touch</h2>
+          <p class="fade-in">Free estimates • Same-week scheduling • Transparent pricing across Northern Virginia</p>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-info fade-in">
+            <h3>Contact Information</h3>
+            <dl class="contact-details">
+              <dt>Phone</dt>
+              <dd><a href="tel:+1 (571) 470-1312">+1 (571) 470-1312</a></dd>
+              <dt>Email</dt>
+              <dd><a href="mailto:Mrhandyman0821@gmail.com">Mrhandyman0821@gmail.com</a></dd>
+              <dt>Hours</dt>
+              <dd>Mon–Sat: 8:00 AM – 6:00 PM<br>Sun: Closed (emergency calls considered)</dd>
+              <dt>Payment</dt>
+              <dd>Cash, Check, Zelle, Credit Card</dd>
+            </dl>
+            <div class="credentials fade-in">
+              <h4>Credentials</h4>
+              <ul>
+                <li>16 Years Experience</li>
+                <li>EPA Lead-Safe Certified</li>
+                <li>Background Checked</li>
+              </ul>
+            </div>
+            <div class="service-area-summary fade-in">
+              <h4>Service Areas</h4>
+              <p>Serving Arlington, Fairfax, Falls Church, Vienna, McLean, Reston, Alexandria, Great Falls, Herndon, Chantilly, Oakton, Burke, Springfield, Annandale, Centreville, Clifton, Lorton, Fairfax Station, Ashburn, and Leesburg.</p>
+            </div>
+          </div>
+          <form class="contact-form fade-in" action="https://formspree.io/f/xzegveek" method="POST" aria-label="Contact form">
+            <div class="form-group">
+              <label for="name">
+                Name <span class="required" aria-hidden="true">*</span>
+                <span class="sr-only" aria-label="required">*</span>
+              </label>
+              <input type="text" id="name" name="name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">
+                Email <span class="required" aria-hidden="true">*</span>
+                <span class="sr-only" aria-label="required">*</span>
+              </label>
+              <input type="email" id="email" name="email" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel">
+            </div>
+            <div class="form-group">
+              <label for="city">City / Area</label>
+              <select id="city" name="city">
+                <option value="">Select your city</option>
+                <option value="Arlington">Arlington</option>
+                <option value="Fairfax">Fairfax</option>
+                <option value="Falls Church">Falls Church</option>
+                <option value="Vienna">Vienna</option>
+                <option value="McLean">McLean</option>
+                <option value="Reston">Reston</option>
+                <option value="Alexandria">Alexandria</option>
+                <option value="Other">Other Northern VA city</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="service">Service Needed</label>
+              <select id="service" name="service">
+                <option value="">What do you need help with?</option>
+                <option value="general-repairs">General Handyman Repairs</option>
+                <option value="plumbing">Plumbing Services</option>
+                <option value="electrical">Electrical Work</option>
+                <option value="appliances">Appliance Installation</option>
+                <option value="gas-work">Gas Work</option>
+                <option value="garbage-disposal">Garbage Disposal Installation</option>
+                <option value="exterior">Exterior Repairs</option>
+                <option value="other">Other / Multiple Services</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">
+                Project Details <span class="required" aria-hidden="true">*</span>
+                <span class="sr-only" aria-label="required">*</span>
+              </label>
+              <textarea id="message" name="message" rows="5" required placeholder="Describe your project, timeline, and any details that would help us prepare for the estimate."></textarea>
+            </div>
+            <!-- Honeypot anti-spam field -->
+            <input type="text" name="_gotcha" style="display:none !important" tabindex="-1" autocomplete="off">
+            <div class="form-consent">
+              <label class="consent-checkbox">
+                <input type="checkbox" id="consent" name="consent" required>
+                <span class="consent-text">I agree to be contacted about a free estimate, and I have read our <a href="privacy.html">Privacy Policy</a>.</span>
+              </label>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Request Free Estimate</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+            <p class="form-note">We typically respond within 2 hours during business hours.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="images/logo.png" alt="Mr Handyman & Appliance Installer LLC logo" class="footer-logo" loading="lazy">
+          <p>Professional handyman services in Northern Virginia. EPA Lead-Safe Certified, background-checked, with 16 years of experience.</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="index.html#experience">Experience</a></li>
+            <li><a href="index.html#our-work">Our Work</a></li>
+            <li><a href="index.html#areas">Service Areas</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+        <nav class="footer-nav" aria-label="Service categories">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html#services">General Handyman Repairs</a></li>
+            <li><a href="index.html#services">Plumbing & Disposal</a></li>
+            <li><a href="index.html#services">Electrical Work</a></li>
+            <li><a href="index.html#services">Appliance & Gas Work</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p><a href="tel:+1 (571) 470-1312">+1 (571) 470-1312</a></p>
+          <p><a href="mailto:Mrhandyman0821@gmail.com">Mrhandyman0821@gmail.com</a></p>
+          <p>Serving Northern VA</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Mr Handyman & Appliance Installer LLC. All rights reserved.</p>
+        <p class="legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
